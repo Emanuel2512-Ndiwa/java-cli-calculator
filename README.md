@@ -1,14 +1,15 @@
-# 🧮 Java CLI Calculator
+# 🧮 Java GUI Calculator
 
 *(Scroll down for Indonesian version / Gulir ke bawah untuk versi Bahasa Indonesia)*
 
 ## 🇬🇧 English Version
 
 ### About This Project
-This is a fundamental Java console-based Calculator application. It is primarily built to grasp the basic concepts of Java programming, such as handling user inputs (`Scanner`), writing conditional statements (`if-else`/`switch-case`), managing basic mathematical operations, and executing CLI workflows.
+This is a desktop-based Calculator application built with Java Graphical User Interface (GUI). Using `javax.swing` and `java.awt`, this project mimics the modern look and feel of graphical calculators with dark modes and colorful operators. It manages action listeners, object construction, and visual layout managers (`BorderLayout`, `GridLayout`).
 
 ### Technologies
-- Language: Java 
+- Language: Java
+- UI Framework: Java Swing & AWT
 
 ### How to Run
 ```bash
@@ -16,8 +17,8 @@ This is a fundamental Java console-based Calculator application. It is primarily
 cd src
 javac *.java
 
-# Run the application (Replace 'Main' with the actual execution class if different)
-java Main
+# Run the application through the main entry point
+java App
 ```
 
 ---
@@ -25,17 +26,19 @@ java Main
 ## 🇮🇩 Bahasa Indonesia
 
 ### Tentang Proyek Ini
-Proyek ini adalah sebuah aplikasi Kalkulator sederhana berbasis konsol (Terminal) yang ditulis seluruhnya menggunakan Java. Aplikasi ini dibangun secara khusus untuk melatih penguasaan dasar-dasar pemrograman Java, mulai dari tata cara menangani masukan pengguna (menggunakan `Scanner`), logika percabangan kondisional (`if-else`/`switch-case`), kalkulasi operasi matematika dasar, hingga memahami tata urutan alur program CLI (Command Line Interface).
+Proyek ini adalah sebuah aplikasi Kalkulator berbasis Desktop (Antarmuka Grafis / GUI) yang dibangun sepenuhnya menggunakan Java. Dengan memanfaatkan fungsi murni `javax.swing` dan `java.awt`, simulasi kalkulator modern ini didesain memiliki tampilan *Dark Mode*, pengikat aksi tombol (*ActionListener*), serta manajemen tata letak yang bersih (`GridLayout`).
 
 ### Teknologi
 - Bahasa Inti: Java
+- UI Framework: Java Swing & AWT
 
 ### Menjalankan Program
+Aplikasi ini memiliki kelas `App.java` sebagai gerbang utama (tempat `public static void main` dijalankan).
 ```bash
 # Pindah ke dalam folder 'src' lalu satukan kompilasinya
 cd src
 javac *.java
 
-# Eksekusi kalkulatornya 
-java Main
+# Eksekusi gerbang utama kalkulatornya 
+java App
 ```
